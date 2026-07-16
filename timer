@@ -1,0 +1,6 @@
+import datetime
+
+s = datetime.datetime.now()
+a = input("երբ սեխմեք ////////enter////// կասի քանի վայրկյան է անցել  ")
+e = datetime.datetime.now()
+print(e - s)
